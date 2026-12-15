@@ -19,8 +19,10 @@ banker properly — which is why BarTab is the Gnome Tavern entry.
 ## Live on the Onyx testnet
 
 - **Realm:** https://onyx.testnets.gno.land/r/g169pu0r6mamx0rv2geqv22g2v5fcgrsn6hqh5x0/bartab
-- **Demo video (89 seconds, narrated walkthrough of the live realm state):**
-  [demo/bartab-demo.mp4](demo/bartab-demo.mp4)
+- **Demo video (95 seconds, dialogue/narration only — no backsound,
+  walkthrough of the live realm state):**
+  [demo/bartab-demo-no-backsound.mp4](demo/bartab-demo-no-backsound.mp4)
+  (credits: [demo/CREDITS-no-backsound.md](demo/CREDITS-no-backsound.md))
 - **Deploy tx:** `MLk9QuRdpu+1Oz1phmkG6R4PLgoQkLTR2r4TxY7VTkM=` (height 1776877)
 
 The demo ran for real on testnet (tab #2, "Bukber"): Alice created the tab,
@@ -200,25 +202,24 @@ with `Escrow paid out: 900000 ugnot` to the payer.
    `https://onyx.testnets.gno.land/r/<your-g1-address>/bartab` and run the
    demo flow below.
 
-## Demo (recorded, 89 seconds)
+## Demo (95 seconds, final version)
 
-The video is a narrated walkthrough of the live realm state on the Onyx
+The final demo video is
+[demo/bartab-demo-no-backsound.mp4](demo/bartab-demo-no-backsound.mp4)
+(95.3 seconds, 1280x720): a debate opening over moving stock video,
+animated slides, an animated escrow bar and counter, checkmarks popping
+in as each friend pays, real photos and short Pexels b-roll clips between
+slides, a live-proof segment, and a BarTab logo end card. Audio is
+dialogue and AI-voice narration only — there is no background music
+(backsound) in this version.
+
+It is a narrated walkthrough of the live realm state on the Onyx
 testnet — every number on screen comes from the realm's real `Render`
-output and every transaction hash is real. Narration is an AI voice.
-
-[demo/bartab-demo.mp4](demo/bartab-demo.mp4)
-
-> **Demo v2 (92 seconds, in review — not yet in the DoraHacks submission):**
-> [demo/bartab-demo-v2.mp4](demo/bartab-demo-v2.mp4) — same live demo data,
-> rebuilt with 9 slides, animated transitions, an animated escrow bar and
-> counter, checkmarks popping in as each friend pays, real photos of friends
-> sharing a meal, and 3 short Pexels b-roll clips (friends celebrating,
-> stacked hands, a joyful laugh) between slides. Narration is the same AI
-> voice at a warmer pace, with light generated music. Closing line:
-> "Split the bill, not the friendship — try BarTab." The photos and clips
-> are free-to-use stock (Pexels) of people who are not BarTab users and do
-> not endorse it — see [demo/CREDITS-v2.md](demo/CREDITS-v2.md). Like v1,
-> this is a narrated walkthrough of real realm state, not a screen recording.
+output and every transaction hash is real. It is not a screen recording.
+The photos and clips are free-to-use stock (Pexels) of people who are
+not BarTab users and do not endorse it — see
+[demo/CREDITS-no-backsound.md](demo/CREDITS-no-backsound.md) for full
+credits and license notes.
 
 1. Three friends, one dinner bill. Alice creates tab "Bukber" on-chain.
 2. Alice adds Bob and Carol; adds the 900000 ugnot bill, split equal.
@@ -234,7 +235,7 @@ bartab.gno       realm (guarded entrypoints + logic + Render)
 bartab_test.gno  17 unit tests (stdlib only)
 gnomod.toml      module gno.land/r/g169pu0r6mamx0rv2geqv22g2v5fcgrsn6hqh5x0/bartab (live deploy)
 README.md        this file
-demo/            demo video (bartab-demo.mp4, 89 s, narrated walkthrough of live state)
+demo/            final demo video (bartab-demo-no-backsound.mp4, 95 s, dialogue only) + credits
 LICENSE          MIT
 ```
 
